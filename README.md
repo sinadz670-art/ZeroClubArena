@@ -11,6 +11,12 @@
   <a href="https://github.com/sinadz670-art/ZeroClubArena/releases/latest">یادداشت انتشار و فایل‌های نسخه</a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/sinadz670-art/ZeroClubArena/releases/download/v1.0.4/ZERO-CLUB-Arena-1.0.4-source.zip">سورس نسخهٔ ۱٫۰٫۴</a> ·
+  <a href="GAME_RULES.md">راهنمای فارسی داوری</a> ·
+  <a href="docs/screenshots">تصاویر محیط برنامه</a>
+</p>
+
 ## معرفی برنامه
 
 زیرو کلاب آرنا برای داور و برگزارکنندهٔ مسابقه ساخته شده است. داور می‌تواند زمان هر دست، امتیازها، صاحب گل و کارت‌ها را روی یک گوشی مدیریت کند. برگزارکننده هم می‌تواند تیم‌ها را قرعه‌کشی کند و با ثبت برندهٔ هر بازی، مسیر صعود تا قهرمانی را روی یک جدول ببیند.
