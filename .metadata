@@ -31,3 +31,5 @@ migration:
   unmanaged_files:
     - 'lib/main.dart'
     - 'ios/Runner.xcodeproj/project.pbxproj'
+
+# v1.0.4 SHA-256: 18c0c7fc366dc9c6d4609e9ca990d9bd958a20b58f22cbaad5c9309467669794

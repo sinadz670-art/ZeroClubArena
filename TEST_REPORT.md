@@ -37,3 +37,5 @@ flutter test integration_test/offline_test.dart -d emulator-5554 --no-uninstall 
 در نصب به‌روزرسانی، هویت بسته، گواهی، تاریخ نصب اولیه، هش فایل نصب‌شده و سوابق قبلی بررسی شدند. گوشی فیزیکی و نسخهٔ آی‌اواس در این آزمون پوشش داده نشدند.
 
 </div>
+
+<!-- v1.0.4 SHA-256: bc89ae76c646535888631b367ce8f868c17ac3fc73dcc59bfa562ca75a8fc0f2 -->
