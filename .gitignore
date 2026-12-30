@@ -97,5 +97,3 @@ credentials*.json
 service-account*.json
 google-services.json
 GoogleService-Info.plist
-
-# v1.0.4 SHA-256: b401ecce6cc7f6e26f26924bf86dcc1d1a1b2ffefb2aafe831576b88753977e3

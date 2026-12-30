@@ -828,5 +828,3 @@ packages:
 sdks:
   dart: ">=3.14.0 <4.0.0"
   flutter: ">=3.47.0"
-
-# v1.0.4 SHA-256: af69f3b44b923b95543055c7c1ad0f21544aecd12320ba8ee8e997292380d04d

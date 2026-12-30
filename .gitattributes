@@ -6,5 +6,3 @@
 *.ttf binary
 android/gradlew text eol=lf
 *.bat text eol=crlf
-
-# v1.0.4 SHA-256: 3b7427b1791720e6a9a768ebf96637cc76e6f850f79c2297f2ae995c8af5a976

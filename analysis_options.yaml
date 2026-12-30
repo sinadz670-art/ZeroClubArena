@@ -5,5 +5,3 @@ analyzer:
     - build/**
     - android/**
     - ios/**
-
-# v1.0.4 SHA-256: f0ac1ec780946b6c7182cf5daea96075d9a9cd3d40effffcddfdc146c3a3b523
